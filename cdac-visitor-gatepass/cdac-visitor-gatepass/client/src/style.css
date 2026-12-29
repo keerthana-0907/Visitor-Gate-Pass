@@ -1,0 +1,812 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #243447;
+  background: #f3f6fa;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3f6fa;
+}
+
+
+/* HEADER */
+
+.site-header {
+  width: 100%;
+  min-height: 82px;
+  padding: 9px 5%;
+  background: #102d4e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cdac-header-text {
+  text-align: left;
+}
+
+.cdac-header-text h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.cdac-header-text p {
+  margin: 5px 0 0;
+  color: #e5ad45;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.cdac-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 4px;
+  box-shadow: 0 3px 12px #00000025;
+}
+
+
+/* NAVIGATION */
+
+.main-nav {
+  min-height: 48px;
+  padding: 7px 5%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-bottom: 1px solid #dce5ee;
+  box-shadow: 0 3px 10px #00000008;
+}
+
+.main-nav button {
+  padding: 9px 17px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: #183b5c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.main-nav button:hover {
+  background: #eaf2f9;
+  color: #0874b9;
+}
+
+.main-nav .signin-button {
+  background: #dca53d;
+  color: #172e47;
+}
+
+.main-nav .signin-button:hover {
+  background: #f0bd58;
+}
+
+
+/* PAGE LAYOUT */
+
+.home-layout {
+  min-height: calc(100vh - 150px);
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout {
+  min-height: calc(100vh - 150px);
+}
+
+.page-main {
+  width: 100%;
+  flex: 1;
+}
+
+.home-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 25px 22px;
+}
+
+
+/* PRAVESH HERO BANNER */
+
+.home-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 18px 25px;
+  border: 1px solid #4389b8;
+  border-radius: 12px;
+  background: linear-gradient(
+    115deg,
+    #102e50,
+    #14558a,
+    #237eae
+  );
+  background-size: 200% 200%;
+  animation: heroGradient 8s ease infinite;
+  box-shadow: 0 7px 20px #123b6825;
+  text-align: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: #f5d38c;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-pravesh-title {
+  margin: 7px 0 0;
+  color: #ffffff;
+  font-size: 43px;
+  font-weight: 800;
+  letter-spacing: 8px;
+  text-shadow: 0 3px 12px #00000040;
+  animation: titleAppear 1s ease;
+}
+
+.hero-full-form {
+  margin: 5px 0 0;
+  color: #ffdf9a;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  animation: titleAppear 1.2s ease;
+}
+
+.hero-divider {
+  width: 85px;
+  height: 3px;
+  margin: 11px auto;
+  border-radius: 5px;
+  background: #e5ad45;
+  animation: dividerExpand 1.5s ease;
+}
+
+.home-hero p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #e4effa;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+
+/* VISITOR SERVICES */
+
+.services-section {
+  margin-top: 17px;
+}
+
+.center {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #183b5c;
+  font-size: 20px;
+}
+
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.service-card {
+  min-height: 75px;
+  padding: 12px 17px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #ffffff;
+  border: 1px solid #e0e8ef;
+  border-radius: 9px;
+  box-shadow: 0 3px 10px #00000008;
+  transition: 0.25s;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 17px #173e6120;
+  border-color: #a8c9df;
+}
+
+.service-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: #eaf3fb;
+  color: #12649c;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.service-content {
+  flex: 1;
+}
+
+.service-content h3 {
+  margin: 0 0 5px;
+  color: #173b5c;
+  font-size: 15px;
+}
+
+.service-content p {
+  margin: 0;
+  color: #647487;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.service-card button {
+  min-width: 105px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 5px;
+  background: #176da5;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.service-card button:hover {
+  background: #0c4f80;
+  transform: translateY(-1px);
+}
+
+.service-card button.green {
+  background: #21845d;
+}
+
+.service-card button.green:hover {
+  background: #176644;
+}
+
+.service-card button.dark {
+  background: #344b63;
+}
+
+.service-card button.dark:hover {
+  background: #1e3043;
+}
+
+
+/* HOW IT WORKS */
+
+.how-section {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 9px;
+  background: #eaf1f7;
+  border: 1px solid #dce6ef;
+}
+
+.how-section h2 {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #183b5c;
+  font-size: 18px;
+}
+
+.workflow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.workflow-step {
+  flex: 1;
+  padding: 9px 5px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 7px;
+  border: 1px solid #dce5ed;
+  transition: 0.25s;
+}
+
+.workflow-step:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px #00000012;
+}
+
+.workflow-step span {
+  display: inline-flex;
+  width: 29px;
+  height: 29px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #176da5;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.workflow-step h3 {
+  margin: 6px 0 3px;
+  color: #173b5c;
+  font-size: 13px;
+}
+
+.workflow-step p {
+  margin: 0;
+  color: #718094;
+  font-size: 10px;
+}
+
+.workflow-arrow {
+  color: #c18b29;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+/* APPLICATION PAGES */
+
+.app-layout {
+  padding: 25px 15px;
+}
+
+.panel {
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e1e8ef;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px #0000000a;
+}
+
+.panel.narrow {
+  max-width: 600px;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  color: #173b5c;
+  font-size: 23px;
+}
+
+.panel h3 {
+  color: #1b4f75;
+}
+
+.section-title {
+  margin: 25px 0 15px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dce5ed;
+  font-size: 16px;
+}
+
+.muted {
+  color: #6c7b8b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+/* FORM GRID */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 15px;
+  color: #344b61;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd6e0;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #243447;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #247db5;
+  box-shadow: 0 0 0 3px #247db51a;
+}
+
+input:disabled,
+select:disabled {
+  background: #edf1f5;
+  cursor: not-allowed;
+}
+
+input[readonly] {
+  background: #f0f4f7;
+}
+
+input[type="file"] {
+  padding: 9px;
+  background: #f7f9fb;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.check {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 20px 0;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+.check input {
+  width: auto;
+  margin-top: 3px;
+}
+
+
+/* BUTTONS */
+
+.panel button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #176da5;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.panel button:hover {
+  background: #10527f;
+}
+
+.panel button:disabled {
+  background: #8798a8;
+  cursor: not-allowed;
+}
+
+
+/* NOTIFICATIONS */
+
+.notice {
+  margin-top: 18px;
+  padding: 13px 15px;
+  border-left: 4px solid #21845d;
+  border-radius: 5px;
+  background: #eaf7f0;
+  color: #245b40;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  padding: 12px;
+  border-radius: 5px;
+  background: #fff0f0;
+  color: #b42318;
+  font-size: 13px;
+}
+
+
+/* QR SCANNER */
+
+#reader {
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+#reader button {
+  margin: 5px;
+}
+
+
+/* FOOTER */
+
+.site-footer {
+  width: 100%;
+  padding: 12px 15px;
+  background: #102d4e;
+  color: #dce8f3;
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.3px;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes heroGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes titleAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dividerExpand {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 85px;
+  }
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px;
+  }
+
+  .main-nav button {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .home-content {
+    padding: 14px;
+  }
+
+  .service-card {
+    flex-wrap: wrap;
+  }
+
+  .service-content {
+    min-width: 180px;
+  }
+
+  .service-card button {
+    margin-left: auto;
+  }
+
+  .workflow {
+    flex-wrap: wrap;
+  }
+
+  .workflow-step {
+    min-width: 40%;
+  }
+
+  .workflow-arrow {
+    display: none;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .site-header {
+    min-height: 70px;
+    padding: 9px 15px;
+  }
+
+  .cdac-header-text h2 {
+    font-size: 13px;
+  }
+
+  .cdac-header-text p {
+    font-size: 11px;
+  }
+
+  .cdac-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .hero-pravesh-title {
+    font-size: 30px;
+    letter-spacing: 5px;
+  }
+
+  .hero-full-form {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .home-hero {
+    padding: 18px 12px;
+  }
+
+  .service-card {
+    align-items: flex-start;
+  }
+
+  .service-card button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .site-footer {
+    font-size: 10px;
+  }
+}
+
+
+/* REDUCE ANIMATION FOR USERS WHO PREFER LESS MOVEMENT */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+/* PROFESSIONAL CDAC HEADER */
+
+.site-header {
+  min-height: 100px;
+  padding: 12px 5%;
+  background: linear-gradient(110deg, #092442, #153f65);
+  border-bottom: 4px solid #dca53d;
+}
+
+.cdac-header-text h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-shadow: 0 2px 5px #00000035;
+}
+
+.cdac-header-text p {
+  margin: 4px 0;
+  color: #f4bd55;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.cdac-header-text span {
+  display: block;
+  margin-top: 5px;
+  color: #d7e5f2;
+  font-size: 11px;
+  letter-spacing: 0.7px;
+}
+
+.cdac-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: #ffffff;
+  padding: 5px;
+  border-radius: 9px;
+  box-shadow: 0 4px 14px #00000030;
+  transition: transform 0.3s ease;
+}
+
+.cdac-logo:hover {
+  transform: scale(1.06);
+}
+
+
+/* TWO SERVICE CARDS */
+
+.service-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.service-card {
+  min-height: 85px;
+}
+
+
+/* MOBILE HEADER */
+
+@media (max-width: 700px) {
+
+  .site-header {
+    min-height: 75px;
+    padding: 10px 15px;
+  }
+
+  .cdac-header-text h2 {
+    font-size: 14px;
+    letter-spacing: 0.3px;
+  }
+
+  .cdac-header-text p {
+    font-size: 11px;
+  }
+
+  .cdac-header-text span {
+    font-size: 9px;
+  }
+
+  .cdac-logo {
+    width: 52px;
+    height: 52px;
+  }
+
+}

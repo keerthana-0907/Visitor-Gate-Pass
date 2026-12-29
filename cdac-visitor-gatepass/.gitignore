@@ -1,0 +1,9 @@
+server/.env
+server/private_uploads/
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+.vercel/
+*.log

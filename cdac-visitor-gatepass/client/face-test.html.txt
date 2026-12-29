@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PRAVESH Face Detection Test</title>
+</head>
+<body>
+  <h2>PRAVESH – Face Detection Test</h2>
+
+  <input type="file" id="photo" accept="image/*">
+
+  <br><br>
+
+  <button id="verify">Verify Photograph</button>
+
+  <h3 id="result">Waiting for image...</h3>
+
+  <script type="module" src="/src/face-test.js"></script>
+</body>
+</html>

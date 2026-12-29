@@ -1,0 +1,23 @@
+import { verifyFace } from './utils/faceVerification.js';
+
+const photoInput = document.getElementById('photo');
+const verifyButton = document.getElementById('verify');
+const resultElement = document.getElementById('result');
+
+verifyButton.addEventListener('click', async () => {
+  const photo = photoInput.files[0];
+
+  if (!photo) {
+    resultElement.textContent = 'Please select a photograph first.';
+    return;
+  }
+
+  resultElement.textContent = 'Checking photograph...';
+
+  const result = await verifyFace(photo);
+
+  console.log('Face verification result:', result);
+
+  resultElement.textContent =
+    `${result.status}: ${result.message}`;
+});
