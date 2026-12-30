@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Html5QrcodeScanner } from 'html5-qrcode';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://visitor-gate-pass-production.up.railway.app';
 
 function Header() {
   return (

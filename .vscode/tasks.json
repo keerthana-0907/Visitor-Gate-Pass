@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "start",
+			"path": "cdac-visitor-gatepass/server",
+			"problemMatcher": [],
+			"label": "npm: start - cdac-visitor-gatepass/server",
+			"detail": "node src/index.js"
+		},
+		{
+			"type": "npm",
+			"script": "preview",
+			"path": "cdac-visitor-gatepass/client",
+			"problemMatcher": [],
+			"label": "npm: preview - cdac-visitor-gatepass/client",
+			"detail": "vite preview"
+		}
+	]
+}
